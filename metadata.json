@@ -1,0 +1,6 @@
+{
+  "name": "HTML LearnLab - เว็บไซต์เรียนรู้ภาษา HTML",
+  "description": "ระบบเรียนรู้ภาษา HTML Interactive พร้อมบทเรียน แบบทดสอบ Sandbox และการบันทึกผลคะแนนลง Google Sheet",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
